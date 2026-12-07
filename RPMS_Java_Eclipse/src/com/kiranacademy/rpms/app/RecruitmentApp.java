@@ -38,7 +38,7 @@ public class RecruitmentApp {
 
             try {
                 int choice = Integer.parseInt(sc.nextLine());
-                
+
                 switch (choice) {
                     case 1:
                         candidateService.getAllCandidates()
@@ -106,7 +106,7 @@ public class RecruitmentApp {
                         break;
 
                     case 6:
-                        System.out.println("Application closed.");
+                        System.out.println("Application closed.Thank you.");
                         sc.close();
                         return;
 
