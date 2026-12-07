@@ -42,7 +42,7 @@ Before running the application, configure these environment variables:
 - DB_USER: MySQL username
 - DB_PASSWORD: MySQL password
 
-### Windows PowerShell
+### Windows PowerShell (Setting environment variables)
 
 ```powershell
 $env:DB_URL="jdbc:mysql://localhost:3306/rpms_db?useSSL=false&serverTimezone=Asia/Kolkata"
