@@ -25,19 +25,20 @@ public class RecruitmentApp {
 
         while (true) {
             System.out.println("\n==================================");
-            System.out.println("RECRUITMENT & PLACEMENT SYSTEM");
+            System.out.println(" Recruitment & Placement Dashboard");
             System.out.println("==================================");
-            System.out.println("1. View Candidates");
-            System.out.println("2. Add Candidate");
-            System.out.println("3. View Open Jobs");
-            System.out.println("4. Apply for Job");
-            System.out.println("5. Candidate Technology Report");
-            System.out.println("6. Exit");
+            System.out.println("1. Browse Candidate Profiles");
+            System.out.println("2. Register New Candidate");
+            System.out.println("3. Explore Available Jobs");
+            System.out.println("4. Submit Job Application");
+            System.out.println("5. Technology-wise Candidate Report");
+            System.out.println("6. Exit Application");
             System.out.print("Enter Choice: ");
 
-            int choice = Integer.parseInt(sc.nextLine());
 
             try {
+                int choice = Integer.parseInt(sc.nextLine());
+                
                 switch (choice) {
                     case 1:
                         candidateService.getAllCandidates()
@@ -47,10 +48,10 @@ public class RecruitmentApp {
                     case 2:
                         Candidate c = new Candidate();
 
-                        System.out.print("Candidate Code: ");
+                        System.out.print("Enter Candidate Code: ");
                         c.setCandidateCode(sc.nextLine());
 
-                        System.out.print("Full Name: ");
+                        System.out.print("Enter Full Name: ");
                         c.setFullName(sc.nextLine());
 
                         System.out.print("Email: ");
@@ -71,7 +72,7 @@ public class RecruitmentApp {
                         System.out.print("Backlog Count: ");
                         c.setBacklogCount(Integer.parseInt(sc.nextLine()));
 
-                        System.out.print("Primary Technology: ");
+                        System.out.print("Enter Primary Technology: ");
                         c.setPrimaryTechnology(sc.nextLine());
 
                         c.setProfileStatus("ACTIVE");
