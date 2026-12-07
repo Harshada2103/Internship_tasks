@@ -106,7 +106,7 @@ public class RecruitmentApp {
                         break;
 
                     case 6:
-                        System.out.println("Application closed.Thank you.");
+                        System.out.println("Application closed.\nThank you.");
                         sc.close();
                         return;
 
