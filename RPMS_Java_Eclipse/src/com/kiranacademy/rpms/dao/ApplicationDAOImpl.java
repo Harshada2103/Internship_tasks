@@ -102,6 +102,8 @@ public class ApplicationDAOImpl implements ApplicationDAO {
         a.setEligibilityStatus(rs.getString("eligibility_status"));
         a.setEligibilityReason(rs.getString("eligibility_reason"));
         a.setApplicationStatus(rs.getString("application_status"));
+        int recruiterId = rs.getInt("assigned_recruiter_id");
+        a.setAssignedRecruiterId(rs.wasNull() ? null : recruiterId);
         return a;
     }
 }

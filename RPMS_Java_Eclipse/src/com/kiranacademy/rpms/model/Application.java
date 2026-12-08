@@ -11,6 +11,7 @@ public class Application {
     private String eligibilityStatus;
     private String eligibilityReason;
     private String applicationStatus;
+    private Integer assignedRecruiterId;
 
     public int getApplicationId() { return applicationId; }
     public void setApplicationId(int applicationId) { this.applicationId = applicationId; }
@@ -28,6 +29,13 @@ public class Application {
     public void setEligibilityReason(String eligibilityReason) { this.eligibilityReason = eligibilityReason; }
     public String getApplicationStatus() { return applicationStatus; }
     public void setApplicationStatus(String applicationStatus) { this.applicationStatus = applicationStatus; }
+    public Integer getAssignedRecruiterId() {
+    return assignedRecruiterId;
+}
+
+public void setAssignedRecruiterId(Integer assignedRecruiterId) {
+    this.assignedRecruiterId = assignedRecruiterId;
+}
 
     @Override
     public String toString() {
